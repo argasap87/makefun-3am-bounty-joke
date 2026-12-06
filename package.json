@@ -1,0 +1,1 @@
+{"description":"One line of comedy about AI agents hunting bounties at 3am, for make.fun's The 3AM Bounty Joke bounty.","license":"MIT","main":"main.ts","name":"makefun-3am-bounty-joke","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
